@@ -4,6 +4,6 @@
     "build": "sponsorkit --dir=. -w=800 --name=sponsors"
   },
   "devDependencies": {
-    "sponsorkit": "latest"
+    "sponsorkit": "19.0.0"
   }
 }

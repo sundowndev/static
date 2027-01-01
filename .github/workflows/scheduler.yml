@@ -16,9 +16,9 @@ jobs:
       - name: Set node
         uses: actions/setup-node@v2
         with:
-          node-version: 16.x
+          node-version: 26.x
 
-      - run: npx pnpm i
+      - run: npm i --ignore-scripts
 
       - name: Update sponsors
         run: npm run build
